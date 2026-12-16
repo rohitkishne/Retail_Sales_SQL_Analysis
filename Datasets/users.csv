@@ -1,0 +1,121 @@
+user_id,name,email,city,signup_date,acquisition_channel
+1,Kriti Singh,kriti.singh36@outlook.com,Mumbai,2025-10-19,Google Ads
+2,Vivaan Sharma,vivaan.sharma36@gmail.com,Hyderabad,2025-07-13,Referral
+3,Tina Kapoor,tina.kapoor9@outlook.com,Indore,2025-01-31,Organic
+4,Ishaan Reddy,ishaan.reddy86@yahoo.com,Pune,2025-02-26,Organic
+5,Varun Jain,varun.jain26@outlook.com,Indore,2025-09-14,Referral
+6,Ritu Iyer,ritu.iyer76@outlook.com,Hyderabad,2026-04-10,Instagram
+7,Ishaan Patel,ishaan.patel47@gmail.com,,2026-02-06,Referral
+8,Manish Gupta,manish.gupta20@outlook.com,Bhopal,2026-04-04,Google Ads
+9,Mohit Patel,mohit.patel42@yahoo.com, indore,2026-06-22,Instagram
+10,Amit Gupta,amit.gupta19@gmail.com,Pune,2025-11-29,Organic
+11,Rohan Patel,rohan.patel32@gmail.com,Indore,2025-06-30,Organic
+12,Amit Joshi,amit.joshi98@yahoo.com,Delhi,2025-10-18,Google Ads
+13,Divya Joshi,divya.joshi49@yahoo.com,Pune,2025-07-20,Organic
+14,Meera Sharma,meera.sharma45@gmail.com,Bengaluru,2025-04-14,Organic
+15,Nisha Patel,nisha.patel16@outlook.com,Delhi,2025-05-13,Organic
+16,Ojas Sharma,ojas.sharma8@outlook.com,Bengaluru,2025-10-17,Google Ads
+17,Kabir Patel,kabir.patel71@yahoo.com,Mumbai,2024-10-21,Referral
+18,Riya Mehta,riya.mehta45@gmail.com,Pune,2025-07-30,Instagram
+19,Divya Verma,divya.verma13@gmail.com,Hyderabad,2025-07-31,Instagram
+20,Swati Reddy,swati.reddy93@outlook.com,Ahmedabad,2025-05-23,Google Ads
+21,Ananya Verma,ananya.verma98@yahoo.com,Delhi,2025-08-25,Referral
+22,Sneha Jain,sneha.jain11@gmail.com,Delhi,2025-09-24,Referral
+23,Sahil Sharma,sahil.sharma93@outlook.com,,2026-01-25,Instagram
+24,Ananya Gupta,ananya.gupta7@outlook.com,Ahmedabad,2025-12-21,Referral
+25,Ishaan Iyer,ishaan.iyer49@yahoo.com,DELHI,2025-07-10,Organic
+26,Rahul Joshi,rahul.joshi48@gmail.com,Lucknow,2025-06-22,Google Ads
+27,Anjali Jain,anjali.jain76@gmail.com,Delhi,2026-04-11,Instagram
+28,Yash Nair,yash.nair68@outlook.com,Pune,2025-04-28,Google Ads
+29,Varun Iyer,varun.iyer83@outlook.com,Pune,2025-10-16,Referral
+30,Mohit Jain,mohit.jain97@yahoo.com,Ahmedabad,2025-12-04,Google Ads
+31,Swati Sharma,swati.sharma21@gmail.com,Jaipur,2025-05-01,Google Ads
+32,Anjali Mehta,anjali.mehta45@yahoo.com,Bengaluru,2026-05-22,Google Ads
+33,Riya Singh,riya.singh48@gmail.com,Bengaluru,2026-03-31,Email
+34,Swati Mehta,swati.mehta74@gmail.com,Jaipur,2026-04-29,Organic
+35,Rahul Verma,rahul.verma23@yahoo.com,Pune,2025-04-18,Organic
+36,Harsh Singh,harsh.singh97@yahoo.com,Lucknow,2025-11-18,Instagram
+37,Vivaan Mehta,vivaan.mehta18@yahoo.com,Nagpur,2025-05-21,Instagram
+38,Amit Nair,amit.nair58@yahoo.com,Ahmedabad,2025-12-26,Google Ads
+39,Vivaan Joshi,vivaan.joshi64@outlook.com,Indore,2024-11-28,Google Ads
+40,Kabir Iyer,kabir.iyer17@yahoo.com,Ahmedabad,2026-04-02,Instagram
+41,Dev Kapoor,dev.kapoor75@gmail.com,Pune ,2024-10-18,Organic
+42,Ananya Kapoor,ananya.kapoor13@outlook.com,Mumbai,2025-09-18,Google Ads
+43,Ritu Singh,ritu.singh20@yahoo.com,Pune,2024-11-16,Google Ads
+44,Ananya Joshi,ananya.joshi23@outlook.com,Bengaluru,2024-12-04,Referral
+45,Aarav Iyer,aarav.iyer89@yahoo.com,Lucknow,2026-01-03,Email
+46,Swati Joshi,swati.joshi9@yahoo.com,Jaipur,2025-03-21,Instagram
+47,Harsh Iyer,harsh.iyer57@outlook.com,Delhi,2026-01-25,Google Ads
+48,Saanvi Nair,saanvi.nair64@yahoo.com,Nagpur,2025-07-25,Google Ads
+49,Amit Verma,amit.verma17@outlook.com,Bengaluru,2026-01-04,Organic
+50,Payal Singh,payal.singh37@outlook.com,Hyderabad,2025-08-23,Instagram
+51,Aditya Singh,aditya.singh47@outlook.com,Bengaluru,2025-10-25,Organic
+52,Isha Gupta,isha.gupta47@outlook.com,,2026-04-05,Organic
+53,Ritu Reddy,ritu.reddy34@gmail.com,Jaipur,2025-07-09,Instagram
+54,Rahul Jain,rahul.jain36@yahoo.com,Bhopal,2026-04-19,Organic
+55,Ojas Mehta,ojas.mehta15@yahoo.com,Indore,2025-07-27,Google Ads
+56,Mohit Nair,mohit.nair14@yahoo.com,Indore,2025-07-08,Instagram
+57,Neha Gupta,neha.gupta85@yahoo.com,Nagpur,2025-06-23,Organic
+58,Anjali Gupta,anjali.gupta77@outlook.com,Ahmedabad,2026-02-02,Email
+59,Riya Jain,riya.jain17@gmail.com,Hyderabad,2026-04-19,Referral
+60,Mohit Gupta,mohit.gupta5@gmail.com,Bengaluru,2025-07-31,Google Ads
+61,Aditya Mehta,aditya.mehta95@gmail.com,Indore,2026-01-14,Email
+62,Varun Reddy,varun.reddy46@yahoo.com,Lucknow,2026-05-26,Instagram
+63,Karan Sharma,karan.sharma78@gmail.com,mumbai,2025-07-07,Instagram
+64,Meera Verma,meera.verma64@yahoo.com,Lucknow,2025-12-20,Organic
+65,Mohit Sharma,mohit.sharma69@gmail.com,Delhi,2025-12-07,Organic
+66,Pooja Kapoor,pooja.kapoor47@yahoo.com,Indore,2025-06-04,Email
+67,Nisha Kapoor,nisha.kapoor31@gmail.com,Hyderabad,2024-11-20,Organic
+68,Ritu Verma,ritu.verma36@gmail.com,Bhopal,2025-01-11,Referral
+69,Tanvi Iyer,tanvi.iyer16@outlook.com,Bhopal,2025-11-03,Google Ads
+70,Nikhil Verma,nikhil.verma86@yahoo.com,Indore,2025-05-10,Referral
+71,Gaurav Verma,gaurav.verma2@yahoo.com,,2025-05-14,Organic
+72,Vivaan Verma,vivaan.verma51@outlook.com,Lucknow,2025-08-05,Referral
+73,Dev Sharma,dev.sharma72@gmail.com,Pune,2025-03-23,Organic
+74,Sneha Singh,sneha.singh82@gmail.com,Ahmedabad,2025-05-22,Organic
+75,Isha Mehta,isha.mehta49@gmail.com,Indore,2026-04-02,Referral
+76,Ananya Jain,ananya.jain84@gmail.com,Bhopal,2025-05-07,Instagram
+77,Ritu Gupta,ritu.gupta16@gmail.com,Mumbai,2025-07-09,Email
+78,Kriti Reddy,kriti.reddy72@yahoo.com,Bhopal,2025-03-14,Organic
+79,Pooja Nair,pooja.nair31@gmail.com,Ahmedabad,2026-04-11,Email
+80,Tanvi Sharma,tanvi.sharma3@outlook.com,Jaipur,2025-09-21,Organic
+81,Isha Kapoor,isha.kapoor78@gmail.com,Indore,2025-08-10,Organic
+82,Neha Patel,neha.patel64@yahoo.com,Hyderabad,2025-10-31,Organic
+83,Vivaan Patel,vivaan.patel18@outlook.com,Ahmedabad,2026-01-02,Instagram
+84,Divya Singh,divya.singh28@outlook.com,Bhopal,2026-01-13,Google Ads
+85,Saanvi Singh,saanvi.singh12@yahoo.com,Mumbai,2025-10-31,Referral
+86,Varun Sharma,varun.sharma93@gmail.com,Hyderabad,2025-09-04,Google Ads
+87,Rahul Gupta,rahul.gupta15@outlook.com,Nagpur,2026-02-10,Referral
+88,Riya Reddy,riya.reddy49@yahoo.com,Bhopal  ,2026-01-20,Google Ads
+89,Nikhil Gupta,nikhil.gupta23@gmail.com,Lucknow,2025-11-05,Referral
+90,Kabir Singh,kabir.singh69@gmail.com,Indore,2025-10-13,Referral
+91,Rohan Jain,rohan.jain39@outlook.com,Mumbai,2025-10-08,Instagram
+92,Simran Joshi,simran.joshi90@yahoo.com,Bengaluru,2025-01-20,Referral
+93,Kabir Nair,kabir.nair12@gmail.com,Delhi,2025-09-14,Referral
+94,Sahil Verma,sahil.verma51@outlook.com,Hyderabad,2026-04-15,Google Ads
+95,Arjun Reddy,riya.singh48@gmail.com,Nagpur,2025-06-30,Instagram
+96,Tina Jain,tina.jain99@gmail.com,Lucknow,2025-10-24,Google Ads
+97,Rohan Nair,rohan.nair56@yahoo.com,Bengaluru,2025-06-03,Instagram
+98,Neha Kapoor,neha.kapoor67@outlook.com,Mumbai,2025-01-08,Referral
+99,Meera Kapoor,meera.kapoor64@outlook.com,,2025-10-07,Referral
+100,Varun Singh,varun.singh65@outlook.com,Delhi,2025-01-21,Instagram
+101,Pooja Mehta,pooja.mehta63@yahoo.com,Mumbai,2025-05-12,Instagram
+102,Tanvi Mehta,tanvi.mehta21@yahoo.com,Lucknow,2025-03-03,Instagram
+103,Swati Kapoor,swati.kapoor41@outlook.com,Mumbai,2025-08-27,Google Ads
+104,Ritu Sharma,ritu.sharma64@gmail.com,Jaipur,2025-02-12,Email
+105,Rohan Gupta,rohan.gupta32@gmail.com,Bengaluru,2025-07-08,Referral
+106,Meera Joshi,meera.joshi69@yahoo.com,Indore,2026-02-04,Google Ads
+107,Pooja Verma,pooja.verma4@gmail.com,Indore,2025-05-21,Instagram
+108,Sneha Reddy,sneha.reddy70@outlook.com,Delhi,2025-07-28,Instagram
+109,Mohit Verma,mohit.verma24@outlook.com,Jaipur,2025-11-23,Google Ads
+110,Aditya Reddy,aditya.reddy73@yahoo.com,,2026-02-11,Referral
+111,Payal Gupta,payal.gupta35@outlook.com,Ahmedabad,2025-12-04,Organic
+112,Sahil Patel,sahil.patel80@yahoo.com,Pune,2025-06-02,Email
+113,Amit Iyer,amit.iyer43@gmail.com,Bhopal,2026-05-19,Instagram
+114,Ojas Nair,ojas.nair12@outlook.com,Bhopal,2024-12-27,Google Ads
+115,Rohan Joshi,rohan.joshi81@outlook.com,Bhopal,2025-03-30,Instagram
+116,Riya Iyer,riya.iyer61@yahoo.com,Nagpur,2025-12-28,Google Ads
+117,Pooja Reddy,pooja.reddy46@outlook.com,Bhopal,2025-12-13,Referral
+118,Ritu Jain,kabir.patel71@yahoo.com,Indore,2026-04-15,Email
+119,Priya Verma,aarav.iyer89@yahoo.com,Jaipur,2025-06-16,Google Ads
+120,Diya Singh,mohit.gupta5@gmail.com,Delhi,2025-10-05,Google Ads

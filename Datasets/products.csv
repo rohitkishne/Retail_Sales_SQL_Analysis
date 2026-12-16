@@ -1,0 +1,21 @@
+product_id,product_name,category,price,cost
+1,Earbuds,Electronics,1999,1100
+2,Smartwatch,Electronics,3499,2300
+3,Power Bank,Electronics,1299,800
+4,Bluetooth Speaker,Electronics,2499,1500
+5,T-Shirt,Fashion,599,280
+6,Jeans,Fashion,1499,800
+7,Sneakers,Fashion,2499,1400
+8,Jacket,Fashion,3299,1900
+9,Mixer Grinder,Home,2999,1900
+10,Table Lamp,Home,799,420
+11,Bedsheet,Home,999,520
+12,Water Bottle,Home,499,210
+13,Coffee Pack,Grocery,499,300
+14,Protein Powder,Grocery,1799,1200
+15,Dry Fruits,Grocery,899,600
+16,Olive Oil,Grocery,699,480
+17,Face Wash,Beauty,249,110
+18,Moisturiser,Beauty,549,260
+19,Perfume,Beauty,1499,700
+20,Hair Dryer,Beauty,1299,750
