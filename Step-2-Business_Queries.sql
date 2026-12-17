@@ -7,6 +7,8 @@ FROM orders o
 where o.status = 'Delivered'
 GROUP BY o.order_id 
 
+=====================================================================================================
+
 --2. Top-Performing Products
 SELECT 
 	p.product_name, p.category, sum(oi.amount) as revenue
@@ -20,6 +22,8 @@ GROUP BY p.product_name, p.category
 ORDER BY revenue desc
 LIMIT 10;
 
+=====================================================================================================
+
 --3. Repeat Order Customer
 
 SELECT 
@@ -32,6 +36,8 @@ GROUP BY o.user_id, u.name, u.city
 HAVING count(o.order_id) > 1
 ORDER BY total_orders DESC;
 
+=====================================================================================================
+
 --4. Monthly Sales
 SELECT 
 	STRFTIME('%Y-%m', o.order_date ) as month, sum(o.amount) as sales_revenue
@@ -39,11 +45,15 @@ FROM orders o
 WHERE o.status = 'Delivered'
 group by 1;
 
+=====================================================================================================
+
 --5. Average Order Value
 SELECT 
 	Round(AVG(o.amount),2) as avg_order_value
 FROM orders o
 WHERE o.status = 'Delivered'
+
+=====================================================================================================
 
 --6. Customer Purchase patterns
 --a) Payment Method
@@ -53,6 +63,8 @@ SELECT
 FROM payments p 
 GROUP BY p.payment_method 
 ORDER BY payment_amount desc;
+
+=====================================================================================================
 
 --b) Repeat order in how many days - overall
 WITH rpt_order AS (
@@ -66,6 +78,8 @@ SELECT
 	ROUND(AVG(order_date - prev_date),1) as avg_days__between_orders
 FROM rpt_order 
 WHERE prev_date IS NOT NULL;
+
+=====================================================================================================
 
 --c) Repeat order in how many days - Individual User AVG Days
 WITH repeat_order AS (
@@ -84,6 +98,7 @@ FROM repeat_order
 WHERE prev_date IS NOT NULL
 GROUP BY user_id, name , city 
 
+=====================================================================================================
 
 --7. Category Comparison
 WITH cat_compare AS (
