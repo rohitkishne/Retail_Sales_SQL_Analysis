@@ -36,7 +36,7 @@ SELECT
 FROM monthly_users m1
 JOIN monthly_users m2
 ON m1.user_id = m2.user_id 
-AND m2."month" = STRFTIME('%Y-%m',m1."month" || "-01", "+5 month")
+AND m2."month" = STRFTIME('%Y-%m',m1."month" || "-01", "+1 month")
 GROUP BY m1.month
 ORDER BY m1.month
 
@@ -216,11 +216,11 @@ WITH base AS (
 scored AS (
 	SELECT 
 		user_id,
-		(JULIANDAY('now') - JULIANDAY(last_order)) AS recency_days,
+		CAST(JULIANDAY('now') - JULIANDAY(last_order) as INTEGER) AS recency_days,
 		frequency , monetary ,
-		NTILE(4) OVER (ORDER BY last_order) as r,
-		NTILE(4) OVER (ORDER BY frequency) as f,
-		NTILE(4) OVER (ORDER BY monetary) as m
+		NTILE(4) OVER (ORDER BY last_order ASC, user_id) as r,
+		NTILE(4) OVER (ORDER BY frequency ASC, user_id) as f,
+		NTILE(4) OVER (ORDER BY monetary ASC, user_id) as m
 	FROM base 
 )
 SELECT
@@ -230,7 +230,7 @@ SELECT
 		WHEN r <= 2 AND f >= 3 THEN 'At Risk'
 		WHEN r <= 2 AND f <= 2 THEN 'Lost'
 		ELSE 'Regular'
-	END
+	END AS customer_segment
 FROM scored
 ORDER BY monetary DESC;
 
@@ -252,6 +252,7 @@ SELECT
 	ROUND(AVG(total_spend),0) as avg_ltv,
 	ROUND(AVG(orders),2) AS avg_orders
 FROM per_customer;
+
 
 
 
