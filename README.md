@@ -8,7 +8,13 @@
 [![Domain](https://img.shields.io/badge/Domain-Retail%20Analytics-0F6E56?style=for-the-badge)](#what-this-project-answers)
 [![Grain](https://img.shields.io/badge/Window-Jan%202025%20%E2%80%93%20Dec%202026-1F4B99?style=for-the-badge)](#dataset)
 
-Orders · Products · Payments · Behavioural events · Cohorts · RFM · ABC
+[![Orders](https://img.shields.io/badge/Orders-003B57?style=flat-square)](#dataset)
+[![Products](https://img.shields.io/badge/Products-0F6E56?style=flat-square)](#dataset)
+[![Payments](https://img.shields.io/badge/Payments-1F4B99?style=flat-square)](#02--commercial-performance)
+[![Behavioural events](https://img.shields.io/badge/Behavioural%20events-0E7490?style=flat-square)](#03--growth-retention-and-customer-value)
+[![Cohorts](https://img.shields.io/badge/Cohorts-6D28D9?style=flat-square)](#03--growth-retention-and-customer-value)
+[![RFM](https://img.shields.io/badge/RFM-B45309?style=flat-square)](#metric-rules)
+[![ABC](https://img.shields.io/badge/ABC-9F1239?style=flat-square)](#03--growth-retention-and-customer-value)
 
 </div>
 
@@ -433,6 +439,10 @@ Window functions (`LAG`, `ROW_NUMBER`, `SUM() OVER`, `NTILE`) · cohort and rete
 
 <div align="center">
 
-Retail Sales SQL Analysis · Delivered revenue, retention, and customer value · SQLite
+[![Retail Sales SQL Analysis](https://img.shields.io/badge/Retail%20Sales%20SQL%20Analysis-003B57?style=for-the-badge)](#retail-sales-sql-analysis)
+[![Delivered revenue](https://img.shields.io/badge/Delivered%20revenue-0F6E56?style=for-the-badge)](#headline-results)
+[![Retention](https://img.shields.io/badge/Retention-1F4B99?style=for-the-badge)](#03--growth-retention-and-customer-value)
+[![Customer value](https://img.shields.io/badge/Customer%20value-6D28D9?style=for-the-badge)](#metric-rules)
+[![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
 </div>
